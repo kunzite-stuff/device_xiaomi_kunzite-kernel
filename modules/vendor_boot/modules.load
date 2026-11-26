@@ -1,7 +1,9 @@
 gh_arm_drv.ko
+perf_actuator.ko
 sched-walt.ko
 qcom_ipc_logging.ko
 zsmalloc.ko
+dynamic_readahead.ko
 cpq.ko
 qcom-pdc.ko
 phy-qcom-ufs.ko
@@ -51,6 +53,9 @@ qcom_iommu_util.ko
 iommu-logger.ko
 qti-regmap-debugfs.ko
 zram.ko
+mi_wq_dynamic_priority.ko
+node_cache.ko
+sc.ko
 simtray.ko
 mi_sw_sync.ko
 perfhelper.ko
@@ -98,6 +103,8 @@ metis.ko
 migt.ko
 qrtr.ko
 qrtr-gunyah.ko
+bootinfo.ko
+swinfo.ko
 wifi_ant_check.ko
 bootinfo.ko
 swinfo.ko
